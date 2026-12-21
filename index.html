@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bilişim Strike | Oyun Tanıtımı</title>
+<style>
+:root{color-scheme:dark;--bg:#080a10;--panel:#111722;--line:#263247;--muted:#a5afc0;--purple:#702cff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#26134c 0,transparent 45%),var(--bg);color:#f5f6fb;font:16px/1.55 Inter,Segoe UI,Arial,sans-serif}
+header{height:76px;display:flex;align-items:center;padding:0 max(22px,calc((100% - 1160px)/2));border-bottom:1px solid #ffffff14;background:#080a10dd;position:sticky;top:0;backdrop-filter:blur(12px);z-index:4}
+header img{height:54px;width:54px;object-fit:contain}
+main{max-width:1160px;margin:auto;padding:36px 22px 70px}
+.hero{min-height:420px;border:1px solid var(--line);border-radius:25px;background:linear-gradient(115deg,#171b29 0%,#111521 55%,#1b1231 100%);display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:25px;padding:clamp(24px,5vw,55px);overflow:hidden}
+.kicker{font-size:12px;font-weight:900;letter-spacing:3px;color:#b69aff}
+h1{font-size:clamp(42px,6vw,72px);line-height:1.02;margin:12px 0 18px;letter-spacing:-2px}
+.hero p{max-width:540px;color:var(--muted);font-size:17px}
+.hero-logo{display:flex;align-items:center;justify-content:center;min-height:260px}
+.hero-logo img{width:min(100%,360px);max-height:320px;object-fit:contain;filter:drop-shadow(0 20px 35px #6a2cff55)}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:12px;padding:14px 22px;background:var(--purple);color:white;text-decoration:none;font-weight:850;margin-top:16px;box-shadow:0 10px 28px #702cff44;transition:.2s}
+.btn:hover{transform:translateY(-2px);background:#854cff}
+section{margin-top:42px}.heading{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:17px}
+h2{font-size:27px;margin:0}.hint{color:var(--muted);font-size:13px}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.feature{border:1px solid var(--line);border-radius:17px;background:var(--panel);padding:22px;min-height:150px}
+.symbol{font-size:26px;margin-bottom:10px}.feature h3{margin:0 0 5px;font-size:17px}.feature p{margin:0;color:var(--muted);font-size:14px}
+.gallery{display:grid;grid-template-columns:1.2fr .8fr;gap:15px}
+.visual{min-height:205px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(135deg,#25164b,#111827 65%,#29203b);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;padding:25px}
+.visual:before{content:"";position:absolute;width:260px;height:260px;border:1px solid #a98aff33;border-radius:50%;box-shadow:0 0 0 35px #a98aff0b,0 0 0 70px #a98aff08}
+.visual img{position:relative;width:min(70%,260px);max-height:190px;object-fit:contain;filter:drop-shadow(0 12px 22px #0009)}
+.visual.alt{background:linear-gradient(135deg,#121b2b,#29184c)}
+.visual.alt img{width:140px;opacity:.9}
+.note{color:#8490a3;font-size:12px;margin-top:10px}
+.cta{border:1px solid #5837a0;background:linear-gradient(110deg,#20133d,#111722);border-radius:22px;padding:28px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.cta p{color:var(--muted);margin:5px 0 0}
+footer{border-top:1px solid #ffffff14;text-align:center;padding:23px;color:#758196;font-size:13px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;text-align:center}.hero p{margin-inline:auto}.hero-logo{min-height:170px}.hero-logo img{max-height:200px}.feature-grid{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.cta{flex-direction:column;text-align:center}.heading{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><img src="bilisim-strike-logo.png" alt="Ana sitenin logosu"></header>
+<main>
+<section class="hero">
+ <div><div class="kicker">OYUN TANITIMI</div><h1>Bilişim<br>Strike</h1>
+ <p>Çevrim içi FPS deneyimine katıl. Modunu ve haritanı seç, karakterini hazırla ve arkadaşlarınla aynı odada oyna.</p>
+ <a class="btn" href="https://bilisim-strike.vercel.app/" target="_blank" rel="noopener">OYUNA GİT <span aria-hidden="true">↗</span></a></div>
+ <div class="hero-logo"><img src="bilisim-strike-logo.png" alt="Bilişim Strike oyun logosu"></div>
+</section>
+<section>
+ <div class="heading"><h2>Oyun özellikleri</h2><span class="hint">Bilişim Strike içeriğinden</span></div>
+ <div class="feature-grid">
+  <article class="feature"><div class="symbol">🎮</div><h3>FPS oynanış</h3><p>WASD hareket, nişan alma, ateş etme ve farklı silahları kullanma.</p></article>
+  <article class="feature"><div class="symbol">🗺️</div><h3>Modlar ve haritalar</h3><p>Oyun menüsünden oyun modunu ve haritayı seç.</p></article>
+  <article class="feature"><div class="symbol">👥</div><h3>Arkadaşlarınla oyna</h3><p>Oda kur, oda numarasını paylaş veya bir arkadaşının odasına katıl.</p></article>
+  <article class="feature"><div class="symbol">🎒</div><h3>Karakter ve silahlar</h3><p>Karakter, silah, tabanca, bıçak ve kaplama seçeneklerini incele.</p></article>
+  <article class="feature"><div class="symbol">⚙️</div><h3>Oyun ayarları</h3><p>Fare hassasiyeti, görüş açısı, ses ve grafik seçeneklerini düzenle.</p></article>
+  <article class="feature"><div class="symbol">🖥️</div><h3>Tarayıcıdan erişim</h3><p>Oyunun kendi web adresinden giriş yapıp oynamaya başla.</p></article>
+ </div>
+</section>
+<section>
+ <div class="heading"><h2>Bilişim Strike görselleri</h2><span class="hint">Oyunun kendi dosyalarından alınan logo</span></div>
+ <div class="gallery">
+  <div class="visual"><img src="bilisim-strike-logo.png" alt="Oyunun kendi dosyasından çıkarılan Bilişim Strike logosu"></div>
+  <div class="visual alt"><img src="bilisim-strike-logo.png" alt="Bilişim Strike logosu"></div>
+ </div>
+ <p class="note">Not: Paylaştığın oyun HTML dosyasında oyun logosu gömülüydü; onu çıkardım. Dosyada gerçek oyun içi ekran görüntüleri bulunmadığı için sahte ekran görüntüsü eklemedim. Gerçek oyun ekran görüntülerini gönderirsen bu bölüme yerleştirebilirim.</p>
+</section>
+<section class="cta">
+ <div><h2>Maça hazır mısın?</h2><p>Bilişim Strike'ın kendi sitesine geç ve oyuna katıl.</p></div>
+ <a class="btn" href="https://bilisim-strike.vercel.app/" target="_blank" rel="noopener">BİLİŞİM STRIKE'I OYNA ↗</a>
+</section>
+</main>
+<footer>Bilişim Strike · Oyun tanıtım sayfası</footer>
+</body></html>
